@@ -1,0 +1,25 @@
+
+# Entorno virtual
+.venv/
+venv/
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+
+# Archivos temporales de Jupyter
+.ipynb_checkpoints/
+
+# Checkpoints y pesos de modelos
+*.pt
+*.pth
+*.ckpt
+
+# Datos descargados
+*.zip
+
+# Resultados y logs
+*.log
+
+# Configuraciones locales
+.env
