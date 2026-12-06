@@ -1,0 +1,45 @@
+{
+  "model": "Modelo A - BiLSTM Encoder-Decoder + Luong Attention",
+  "test_audit_id": "dbac04ac5648",
+  "training": {
+    "epochs_in_history": 14,
+    "best_epoch": 5,
+    "best_train_loss": 1.3852752774921129,
+    "best_validation_loss": 2.435843100673274,
+    "verified_validation_loss": 2.435843100673274,
+    "epoch_seconds": null,
+    "mean_epoch_seconds": null
+  },
+  "test": {
+    "loss": 2.4191362083506953,
+    "perplexity": 11.23614942977897,
+    "tokens": 36823
+  },
+  "bleu": {
+    "global": 29.543731524036996,
+    "medium_8_18": 29.852490045725624,
+    "long_gt18": 16.98220715937357,
+    "medium_count": 3611,
+    "long_count": 31,
+    "signature": "nrefs:1|case:mixed|eff:no|tok:13a|smooth:exp|version:2.6.0",
+    "normalization": "lowercase, remove accents and Unicode punctuation, collapse whitespace"
+  },
+  "model_parameters": {
+    "total": 18191745,
+    "trainable": 18191745
+  },
+  "inference": {
+    "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "sample_size": 100,
+    "latency_ms_per_sentence": 11.64990599997509,
+    "translations_per_second": 85.83760246667555,
+    "protocol": "greedy generation; source tensors prepared before timing; CUDA synchronized; tokenization and text decoding excluded"
+  },
+  "qualitative_indices": [
+    0,
+    10,
+    172,
+    2375,
+    3360
+  ]
+}
