@@ -4,6 +4,7 @@
 venv/
 .venv_recovery/
 venv_recovery/
+/.venv_recovery/
 
 # Archivos temporales de Python
 __pycache__/
@@ -38,3 +39,47 @@ venv_recovery/
 
 # Checkpoints y exportaciones de entrenamiento
 /outputs/checkpoints/modeloD/
+# Modelos preentrenados y exportaciones locales
+/data/pretrained/modeloD/
+/outputs/checkpoints/modeloD/
+# Entornos virtuales
+.venv/
+/.venv/
+venv/
+env/
+/.venv_recovery/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Checkpoints y modelos entrenados
+outputs/checkpoints/
+outputs/**/export/
+data/pretrained/
+
+# Archivos de configuración y secretos
+.env
+.env.*
+!.env.example
+
+# Archivos temporales
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Cachés
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Archivos del sistema
+.vscode/
