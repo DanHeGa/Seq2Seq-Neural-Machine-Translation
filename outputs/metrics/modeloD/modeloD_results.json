@@ -1,0 +1,110 @@
+{
+  "model": "Helsinki-NLP/opus-mt-en-es",
+  "audit": "dbac04ac5648",
+  "selected": "D2",
+  "experiments": {
+    "D1": {
+      "config": {
+        "lr": 5e-05,
+        "batch": 4,
+        "accum": 4,
+        "epochs": 2,
+        "max_length": 256,
+        "weight_decay": 0.01,
+        "audit": "dbac04ac5648",
+        "amp": "torch.bfloat16"
+      },
+      "best_epoch": 2,
+      "best_val_loss": 0.5783400039443491,
+      "history": {
+        "train_loss": [
+          0.6237012679607095,
+          0.42655957445181586
+        ],
+        "val_loss": [
+          0.5882832756025063,
+          0.5783400039443491
+        ],
+        "epoch_seconds": [
+          465.3027680999985,
+          638.3636332999995
+        ]
+      }
+    },
+    "D2": {
+      "config": {
+        "lr": 2e-05,
+        "batch": 4,
+        "accum": 4,
+        "epochs": 2,
+        "max_length": 256,
+        "weight_decay": 0.01,
+        "audit": "dbac04ac5648",
+        "amp": "torch.bfloat16"
+      },
+      "best_epoch": 2,
+      "best_val_loss": 0.555432830562323,
+      "history": {
+        "train_loss": [
+          0.596333332586945,
+          0.4756477535893167
+        ],
+        "val_loss": [
+          0.5601724647016245,
+          0.555432830562323
+        ],
+        "epoch_seconds": [
+          6231.9452378999995,
+          493.9193733000029
+        ]
+      }
+    }
+  },
+  "test_loss": 0.5308794438272292,
+  "perplexity": 1.7004270813382254,
+  "bleu": {
+    "global": 57.90833431448306,
+    "medium_8_18": 57.85886381765104,
+    "long_gt18": 58.66674301676739
+  },
+  "bleu_signature": "nrefs:1|case:mixed|eff:no|tok:none|smooth:exp|version:2.6.0",
+  "medium_count": 3611,
+  "long_count": 31,
+  "total_params": 77943296,
+  "trainable_params": 77943296,
+  "latency_ms": 258.3575740000015,
+  "latency_test100_ms": 357.7165619999869,
+  "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+  "examples": [
+    {
+      "index": 0,
+      "english": "You have to write the correct zip code.",
+      "reference": "Debes poner el código postal correcto.",
+      "prediction": "Tienes que escribir el código postal correcto."
+    },
+    {
+      "index": 1,
+      "english": "You can't make an omelet without breaking eggs.",
+      "reference": "No podés hacer un omelet sin romper los huevos.",
+      "prediction": "No puedes hacer un omelet sin quebrar huevos."
+    },
+    {
+      "index": 2,
+      "english": "My mother is sick with a bad cold.",
+      "reference": "Mi madre ha pillado un terrible resfriado.",
+      "prediction": "Mi madre está enferma de un resfriado."
+    },
+    {
+      "index": 172,
+      "english": "I've heard that it's impossible to sound like a native speaker unless one starts speaking the language before the age of twelve.",
+      "reference": "Oí que es imposible sonar como un hablante nativo a menos que uno empiece a hablar la lengua antes de los doce años.",
+      "prediction": "He oído que es imposible sonar como un hablante nativo a menos que uno empiece a hablar la lengua antes de los doce años."
+    },
+    {
+      "index": 254,
+      "english": "I came here to see if there was something I could do to help, but there doesn't seem to be anything for me to do.",
+      "reference": "Vine aquí para ver si había algo que pudiera hacer para ayudar, pero parece que no hay nada para que yo haga.",
+      "prediction": "Vine aquí a ver si había algo que pudiera hacer para ayudar, pero no parece que haya nada que yo pueda hacer."
+    }
+  ]
+}
