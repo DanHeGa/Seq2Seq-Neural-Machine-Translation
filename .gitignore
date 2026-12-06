@@ -4,6 +4,7 @@
 /.venv/
 venv/
 env/
+/.venv_recovery/
 
 # Python
 __pycache__/
