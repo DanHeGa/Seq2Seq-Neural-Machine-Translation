@@ -2,6 +2,8 @@
 # Entorno virtual
 .venv/
 venv/
+.venv_recovery/
+venv_recovery/
 
 # Archivos temporales de Python
 __pycache__/
@@ -23,3 +25,16 @@ __pycache__/
 
 # Configuraciones locales
 .env
+
+
+# Entornos virtuales
+.venv/
+venv/
+.venv_recovery/
+venv_recovery/
+
+# Modelos preentrenados
+/data/pretrained/modeloD/
+
+# Checkpoints y exportaciones de entrenamiento
+/outputs/checkpoints/modeloD/
