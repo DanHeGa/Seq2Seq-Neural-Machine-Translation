@@ -1,0 +1,26 @@
+{
+    "model": "Modelo A - BiLSTM + Luong Attention",
+    "training": {
+        "total_epochs": 14,
+        "best_epoch": 5,
+        "best_train_loss": 1.3852752774921129,
+        "best_validation_loss": 2.435843100673274,
+        "test_loss": 2.418936607084776
+    },
+    "bleu": {
+        "overall": 13.01,
+        "short_sentences": 12.97,
+        "medium_sentences": 13.2,
+        "long_sentences": 9.81
+    },
+    "model_parameters": {
+        "total": 18191745,
+        "trainable": 18191745
+    },
+    "inference": {
+        "device": "NVIDIA GeForce RTX 4070 Laptop GPU",
+        "num_runs": 100,
+        "average_time_ms": 5.51,
+        "translations_per_second": 181.65
+    }
+}
